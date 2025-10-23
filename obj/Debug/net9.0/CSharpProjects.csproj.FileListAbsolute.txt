@@ -1,0 +1,14 @@
+C:\Users\user\Documents\CSharpProjects\obj\Debug\net9.0\CSharpProjects.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Documents\CSharpProjects\obj\Debug\net9.0\CSharpProjects.AssemblyInfoInputs.cache
+C:\Users\user\Documents\CSharpProjects\obj\Debug\net9.0\CSharpProjects.AssemblyInfo.cs
+C:\Users\user\Documents\CSharpProjects\obj\Debug\net9.0\CSharpProjects.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\CSharpProjects\bin\Debug\net9.0\CSharpProjects.exe
+C:\Users\user\Documents\CSharpProjects\bin\Debug\net9.0\CSharpProjects.deps.json
+C:\Users\user\Documents\CSharpProjects\bin\Debug\net9.0\CSharpProjects.runtimeconfig.json
+C:\Users\user\Documents\CSharpProjects\bin\Debug\net9.0\CSharpProjects.dll
+C:\Users\user\Documents\CSharpProjects\bin\Debug\net9.0\CSharpProjects.pdb
+C:\Users\user\Documents\CSharpProjects\obj\Debug\net9.0\CSharpProjects.dll
+C:\Users\user\Documents\CSharpProjects\obj\Debug\net9.0\refint\CSharpProjects.dll
+C:\Users\user\Documents\CSharpProjects\obj\Debug\net9.0\CSharpProjects.pdb
+C:\Users\user\Documents\CSharpProjects\obj\Debug\net9.0\CSharpProjects.genruntimeconfig.cache
+C:\Users\user\Documents\CSharpProjects\obj\Debug\net9.0\ref\CSharpProjects.dll
